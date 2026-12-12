@@ -58,6 +58,8 @@ Mein Ziel ist die kontinuierliche Weiterentwicklung in Richtung IT-Systemadminis
 
 ### Microsoft 365 – Entra ID & Intune Home Lab
 
+**[Zur vollständigen Projektdokumentation](https://github.com/EnderAkk/Microsoft-365-Entra-Intune-Lab)**
+
 **Projektbeginn:** Dezember 2026  
 **Status:** In aktiver Entwicklung
 
