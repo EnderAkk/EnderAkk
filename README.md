@@ -85,6 +85,8 @@ Bisherige Implementierungen:
 
 ### IHK-Abschlussprojekt – PacketFence NAC (2025)
 
+**[Zur vollständigen Projektdokumentation](https://github.com/EnderAkk/IHK-Project-PacketFence-NAC)**
+
 Planung und Implementierung einer Netzwerkzugriffskontrolle mit PacketFence in einer isolierten virtuellen Testumgebung.
 
 Projektinhalte:
